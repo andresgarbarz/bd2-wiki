@@ -2,6 +2,10 @@
 
 Esta es la puerta de entrada al conocimiento curado. Cada afirmación importante remite a una fuente oficial mediante el [catálogo](../material/catalogo.tsv). El texto extraído sirve para buscar; los PDFs siguen siendo la autoridad cuando una página contiene diagramas.
 
+## Apuntes para el final
+
+Para **aprender cada tema de cero** (explicación paso a paso, ejemplos, preguntas de parciales anteriores con respuesta, errores típicos y autoevaluación), empezá por los [apuntes](apuntes/README.md): 19 apuntes en orden de estudio, del modelo relacional a DynamoDB. Las páginas de abajo son la síntesis con fuentes, para repasar.
+
 ## Ruta sugerida
 
 1. [Introducción a SGBD](temas/01-introduccion-sgbd.md)
@@ -36,6 +40,7 @@ Esta es la puerta de entrada al conocimiento curado. Cada afirmación importante
 - [Dudas y conflictos detectados](dudas-y-conflictos.md)
 - [Preguntas de repaso](repaso/preguntas.md)
 - [Guías prácticas](../practica/README.md)
+- [Exámenes anteriores, con tus resoluciones](../practica/examenes-anteriores/README.md)
 - [Esquema de películas](../material/figuras/P03-p1-esquema-peliculas.png)
 - [Esquema de envíos del TP 4](../material/figuras/P04-p1-esquema-envios.png)
 - [Esquemas del TP 6](../material/figuras/README.md)

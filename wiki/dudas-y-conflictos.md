@@ -273,6 +273,12 @@ Referencias externas: [release notes oficiales de MySQL 9.7](https://dev.mysql.c
 - **Películas: notación PostgreSQL.** La consulta califica las tablas con el esquema `unc_esq_peliculas.`; en el entorno MySQL del repositorio el esquema equivalente es la base `mydb` [SQL01]. [P14, p. 2]
 - **Decisión:** resolver con los supuestos explícitos en el [espacio de práctica](../practica/parcial/README.md). La consulta Neo4j se lee con T17; ya no hace falta marcar toda la sintaxis como complemento.
 
+## Comparación con `NULL`: ¿FALSO o desconocido?
+
+- T05A dice que comparar un nulo con `=`, `>`, `!=`, etc. da "siempre FALSO", aunque en la misma lámina enumera tres resultados posibles: verdadero, falso y desconocido. [T05A, pp. 12, 16]
+- T05B explica la lógica trivaluada: la comparación con un nulo se evalúa a **desconocido** (UNKNOWN), y `WHERE` sólo deja pasar lo verdadero. [T05B, pp. 26–28]
+- **Decisión:** en los apuntes se enseña UNKNOWN, como en T05B y en el estándar SQL. "FALSO" de T05A se lee como "la fila no se devuelve", que es el efecto práctico en un `WHERE`. La diferencia importa con `NOT`: `NOT (UNKNOWN)` sigue siendo UNKNOWN, y por eso `NOT IN` con un nulo en la subconsulta devuelve cero filas. Ver [apunte 04](apuntes/04-consultas-sql.md).
+
 ## Posición de `NULL` al ordenar
 
 - T05B afirma que, para `ORDER BY`, `NULL` es el "mayor". [T05B, p. 29]
@@ -285,6 +291,11 @@ Referencias externas: [release notes oficiales de MySQL 9.7](https://dev.mysql.c
 - La guía visual de T20 ubica Redis en CP, Cassandra y el sistema Dynamo del paper en AP, y MongoDB en CP. No rotula DynamoDB. [T20, p. 31]
 - T20 no da una etiqueta CAP del servicio DynamoDB. Del paper de 2007 resume “disponibilidad por encima de consistencia” y pregunta si DynamoDB es ese producto. [T20, p. 5]
 - **Decisión:** al clasificar, nombrar la fuente y la arquitectura (HA 3.4, instancia única, o el paper Dynamo). No completar la etiqueta que la fuente no fija. El gráfico didáctico de MongoDB CP y Cassandra AP sigue siendo el de T13. [T13, p. 18]
+
+## Neo4j: restricción sobre `Publication` y error sobre `Person`
+
+- T17 crea `CREATE CONSTRAINT FOR (p:Publication) REQUIRE p.name IS UNIQUE`, luego un nodo `Person` y muestra un error de unicidad sobre la etiqueta `Person`. La restricción mostrada no puede producir ese error. [T17, p. 28]
+- **Decisión:** conservar el original; en el [apunte 17](apuntes/17-neo4j.md) se enseña que la restricción aplica sólo a la etiqueta declarada.
 
 ## Neo4j HA y Causal Clustering
 
@@ -311,3 +322,13 @@ Referencias externas: [release notes oficiales de MySQL 9.7](https://dev.mysql.c
 - Los nueve CSV de la consigna están en `material/entrada/datasets_farmared/` y se copiaron al repositorio del TPO. Los conteos coinciden con P18: 8 clientes, 5 sucursales, 7 farmacéuticos, 5 proveedores, 13 productos, 18 lotes, 9 recetas, 16 ventas y 22 detalles. [P18, pp. 1–4]
 - **Vacío:** no hay clase 19 en este lote. La secuencia recibida salta de la clase 18 a la clase 20.
 - Las guías P15, P16 y P17 descargan `neo4j`, `redis` y `amazon/dynamodb-local` sin etiqueta de versión. No se levantaron esos contenedores al incorporar. [P15, p. 1; P16, p. 1; P17, p. 1]
+
+## Tus respuestas de parciales anteriores
+
+Copiadas sin cambios en [exámenes anteriores](../practica/examenes-anteriores/README.md). Errores detectados al compararlas con el material:
+
+- 2025-2Q, ítem 6, y 2026-1Q, ítem 8: `$group` escrito con `$_id` y el campo sin `$` ni comillas. La forma correcta es `_id: "$campo"`. [T15, pp. 33–34] En 2026-1Q, además, el `$sort` usa `cant` cuando el acumulador se llama `cantProy`.
+- 2025-2Q, ítem 26: `QUORUM = (RF/2) + 1` sin división entera. T16 escribe la fórmula así, pero como cantidad de réplicas es `floor(RF/2) + 1`. [T16, p. 45] Coincide con la decisión de la sección de consistencia de Cassandra.
+- **Decisión:** no modificar tus archivos; las correcciones están en el README de exámenes y en los apuntes 14 y 16.
+- **Vacío:** de 2025-2Q y 2026-1Q no están los enunciados, sólo las respuestas; los ítems V/F y de opción múltiple sin enunciado no se pudieron verificar. Las preguntas de Neo4j están marcadas `SKIP`.
+

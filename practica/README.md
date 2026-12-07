@@ -20,6 +20,7 @@ Los TP 1–13 son guías individuales de práctica. El trabajo obligatorio de en
 
 ## Práctica adicional
 
+- [Exámenes anteriores](examenes-anteriores/README.md): tus respuestas a los parciales 2023-2Q, 2025-2Q, 2026-1Q y sin fecha, tus resoluciones de P14 y las preguntas teóricas, mapeadas por tema a los [apuntes](../wiki/apuntes/README.md), con correcciones.
 - [Ejercicios tipo parcial](parcial/README.md): enunciado P14, con ejercicios de SQL, teoría, seguridad, MongoDB, Neo4j y Cassandra.
 - [Ejercicio de stored procedures](ejercicio-stored-procedure/README.md): registro de entregas, con enunciado P09 e implementación MySQL SQL02.
 - [Ejercicio MongoDB e-commerce](mongodb-ecommerce/README.md): enunciado P11 y solución oficial P11A, con diferencias de alcance registradas.
@@ -27,3 +28,5 @@ Los TP 1–13 son guías individuales de práctica. El trabajo obligatorio de en
 El TP 10 de Cassandra está incorporado como P12 (parte I) y P13 (parte II). Los TP 11, 12 y 13 son P15, P16 y P17. El TPO es P18. Los ID del catálogo identifican fuentes y no equivalen necesariamente al número de TP: P09 ya identifica el ejercicio adicional de stored procedures.
 
 El agente debe trabajar en modo adaptativo: pista, resolución acompañada o solución completa según lo que pidas. Los archivos de solución empiezan vacíos para que el repositorio no revele respuestas por defecto.
+
+Tus propias versiones de las soluciones de los TP 2 a 10 están en tu repositorio personal `BDD-II-ITBA` (carpetas `TP2`…`TP10`). No se copiaron acá: las resoluciones de la wiki (`tp-XX/solucion.md`) son independientes. Si querés compararlas, pedilo y se revisan tema por tema.
