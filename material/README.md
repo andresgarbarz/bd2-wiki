@@ -20,5 +20,6 @@ No copiar manualmente una fuente nueva a `extraido/`: ese contenido se regenera 
 - [2026-10-13 — Seven Databases in Seven Weeks](incorporaciones/2026-10-13-seven-databases.md): bibliografía B01, uso local y acotado al TP 9.
 - [2026-10-13 — Ejercicios tipo parcial](incorporaciones/2026-10-13-ejercicios-parcial.md): P14, siete páginas y cuatro figuras.
 - [2026-11-03 — Neo4j, Redis, DynamoDB y TPO](incorporaciones/2026-11-03-neo4j-redis-dynamodb-tpo.md): diez fuentes; la clase 19 y los CSV del TPO no vinieron en el lote.
+- [2026-12-14 — Finales anteriores](incorporaciones/2026-12-14-finales.md): tres fotos del final 2026-1C (P19A–C) y reconstrucciones no oficiales de alumnos (X01–X06: Nash, 2023-2C, 2025-1C y 2025-2C 1.ª y 2.ª fecha); repetidos identificados por contenido.
 
 Los ID no tienen que coincidir con el número de clase o de TP. Se asignan sin reutilizar los existentes; las series con sufijos agrupan partes y recursos relacionados.

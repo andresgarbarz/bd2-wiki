@@ -4,7 +4,7 @@ Esta es la puerta de entrada al conocimiento curado. Cada afirmación importante
 
 ## Apuntes para el final
 
-Para **aprender cada tema de cero** (explicación paso a paso, ejemplos, preguntas de parciales anteriores con respuesta, errores típicos y autoevaluación), empezá por los [apuntes](apuntes/README.md): 19 apuntes en orden de estudio, del modelo relacional a DynamoDB. Las páginas de abajo son la síntesis con fuentes, para repasar.
+Para **aprender cada tema de cero** (explicación paso a paso, ejemplos, preguntas de parciales anteriores con respuesta, errores típicos y autoevaluación), empezá por los [apuntes](apuntes/README.md): 19 apuntes en orden de estudio, del modelo relacional a DynamoDB. Para **practicar el formato del final**, usá los [finales anteriores](../practica/finales/README.md). Las páginas de abajo son la síntesis con fuentes, para repasar.
 
 ## Ruta sugerida
 
@@ -41,6 +41,7 @@ Para **aprender cada tema de cero** (explicación paso a paso, ejemplos, pregunt
 - [Preguntas de repaso](repaso/preguntas.md)
 - [Guías prácticas](../practica/README.md)
 - [Exámenes anteriores, con tus resoluciones](../practica/examenes-anteriores/README.md)
+- [Finales anteriores](../practica/finales/README.md): final 2026-1C (fotos oficiales) y finales 2023-2C a 2025-2C reconstruidos por alumnos, con [resolución verificada](../practica/finales/solucion.md) y su [incorporación](../material/incorporaciones/2026-12-14-finales.md)
 - [Esquema de películas](../material/figuras/P03-p1-esquema-peliculas.png)
 - [Esquema de envíos del TP 4](../material/figuras/P04-p1-esquema-envios.png)
 - [Esquemas del TP 6](../material/figuras/README.md)
@@ -86,3 +87,4 @@ Para **aprender cada tema de cero** (explicación paso a paso, ejemplos, pregunt
 | Redis y clave-valor | T18, T19, P16, P16A | Curado; P16A no resuelve la guía; tabla IMDB recuperada de la página |
 | DynamoDB | T20, P17 | Curado; el servicio no recibe etiqueta CAP en T20; la guía visual clasifica al paper Dynamo |
 | TPO FarmaRed | P18 | Q01–Q15 y grafo implementados e integrados en main; 25 pruebas con MongoDB y Neo4j reales; ver [avances](../entregas/avances-tpo.md). Faltan extras, diagrama de colecciones e informe PDF final. Grupos de 4 y “tres integrantes” sin resolver |
+| Finales anteriores | P19A–P19C, X01–X04, X05A, X05B, X06 | Enunciados transcriptos y resueltos; respuestas de alumnos revisadas y repetidos identificados. HBase y PostGIS sin material; falta la hoja 1 del segundo tema 2026-1C |

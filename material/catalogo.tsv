@@ -59,3 +59,13 @@ P16	catedra-practica	TP 12 — Redis	material/catedra/practica/tp-12-redis.pdf	2
 P16A	catedra-recurso	Solución de un ejercicio de Redis	material/catedra/practica/recursos/p16a-solucion-ejercicio-redis.txt	-	2026	vigente	Solución ejercicio REDIS.txt
 P17	catedra-practica	TP 13 — DynamoDB	material/catedra/practica/tp-13-dynamodb.pdf	2	2026	vigente	ITBA TP 13 - DynamoDB.pdf
 P18	catedra-practica	TPO FarmaRed — sistema de gestión de red de farmacias	material/catedra/practica/tpo-farmared.pdf	7	2026	vigente	TPO_FarmaRed.pdf
+P19A	catedra-examen	Final 2026-1C, tema 1 — hoja 1 (preguntas 1–11, foto)	material/catedra/practica/finales/final-2026-tema-1-hoja-1.jpg	-	2026	vigente	bd2-final26-1.jpg
+P19B	catedra-examen	Final 2026-1C, tema 1 — hoja 2 (preguntas 11–20, foto)	material/catedra/practica/finales/final-2026-tema-1-hoja-2.jpg	-	2026	vigente	bd2-final26-3.jpg
+P19C	catedra-examen	Final 2026-1C, otro tema — hoja 2 (preguntas 10–20, foto; falta la hoja 1)	material/catedra/practica/finales/final-2026-otro-tema-hoja-2.jpg	-	2026	vigente	bd2-final26-2.jpg
+X01	externo-resolucion	Final 2025-2C, 1.ª fecha (dic. 2025), reconstruido de memoria por Nash (ex-alumno; sin respuestas)	material/externo/nash/final-2025-2c-1f-nash.md	-	2025	no-oficial	BDII - Final 1Dic2025 - nash.md
+X02	externo-resolucion	Finales 2023-2C y 2025-1C, 1.ª fecha (dic. 2023 y jul. 2025), reconstruidos por Nash, con sus respuestas (no oficiales)	material/externo/nash/finales-2023-2c-1f-y-2025-1c-1f-nash.md	-	2023–2025	no-oficial	BDII - Finales Viejos - nash.md
+X03	externo-resolucion	Final 2023-2C, 1.ª fecha (dic. 2023), reconstruido por un alumno, con respuestas no oficiales; fuente probable de los enunciados de X02	material/externo/finales-alumnos/final-2023-2c-1f-con-respuestas.docx	-	2023	no-oficial	Final BD2 1ra Fecha Dic 2023.docx
+X04	externo-resolucion	Final 2025-2C, 2.ª fecha (dic. 2025), reconstruido de memoria por un alumno (sin respuestas)	material/externo/finales-alumnos/final-2025-2c-2f.txt	-	2025	no-oficial	final-2025-2C-2F.txt
+X05A	externo-resolucion	Captura rotulada 2025-1C, 1.ª fecha: náufrago; texto idéntico al ej. 1 de X03	material/externo/finales-alumnos/final-2025-1c-1f-captura-ej1.png	-	2025	no-oficial	final2025-1C-1F.png
+X05B	externo-resolucion	Captura rotulada 2025-1C, 1.ª fecha: Redis Sentinel; texto idéntico al ej. 5 de X03	material/externo/finales-alumnos/final-2025-1c-1f-captura-ej5.png	-	2025	no-oficial	final2025-1C-1F-2.png
+X06	externo-resolucion	Final 2025-1C reconstruido por un alumno (sin respuestas); mismos seis ejercicios y orden que el 2025-1C de X02	material/externo/finales-alumnos/final-2025-1c.txt	-	2025	no-oficial	final-2025-1C.txt

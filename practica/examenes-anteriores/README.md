@@ -1,5 +1,7 @@
 # Exámenes anteriores y ejercicios resueltos por vos
 
+Los **finales** (2023–2026) están aparte, en [finales anteriores](../finales/README.md).
+
 Copia sin cambios de tus resoluciones del repositorio personal `BDD-II-ITBA/Parcial/`. Los archivos conservan tus respuestas tal como las escribiste. Las correcciones y aclaraciones están **sólo en este README**.
 
 **Qué hay y qué falta:**
@@ -31,7 +33,7 @@ Los dos parciales completos (33 y 35 ítems) repiten casi la misma estructura. E
 
 En 2026-1Q además aparecen **transacciones** (anomalía *phantom read*, nivel `SERIALIZABLE`, locks S/X; [apunte 10](../../wiki/apuntes/10-transacciones-y-concurrencia.md)).
 
-**No aparecen** en los parciales cargados: Redis y DynamoDB (sí son temas del programa; ver [apuntes 18](../../wiki/apuntes/18-redis-y-clave-valor.md) y [19](../../wiki/apuntes/19-dynamodb.md)), recovery/WAL ([apunte 11](../../wiki/apuntes/11-recovery-y-wal.md)), triggers de forma directa.
+**No aparecen** en los parciales cargados: Redis y DynamoDB (sí son temas del programa; ver [apuntes 18](../../wiki/apuntes/18-redis-y-clave-valor.md) y [19](../../wiki/apuntes/19-dynamodb.md)), recovery/WAL ([apunte 11](../../wiki/apuntes/11-recovery-y-wal.md)), triggers de forma directa. Redis (Sentinel) y DynamoDB **sí aparecen en los finales**: ver [finales anteriores](../finales/README.md).
 
 ## Correcciones a tus respuestas
 

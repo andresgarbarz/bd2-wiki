@@ -21,6 +21,7 @@ Los TP 1–13 son guías individuales de práctica. El trabajo obligatorio de en
 ## Práctica adicional
 
 - [Exámenes anteriores](examenes-anteriores/README.md): tus respuestas a los parciales 2023-2Q, 2025-2Q, 2026-1Q y sin fecha, tus resoluciones de P14 y las preguntas teóricas, mapeadas por tema a los [apuntes](../wiki/apuntes/README.md), con correcciones.
+- [Finales anteriores](finales/README.md): final 2026-1C (20 preguntas de opción múltiple, fotos oficiales P19) y finales 2023-2C, 2025-1C y 2025-2C (1.ª y 2.ª fecha) reconstruidos por alumnos (X01–X05), con el patrón del final, los repetidos y una [resolución](finales/solucion.md) que revisa las respuestas no oficiales.
 - [Ejercicios tipo parcial](parcial/README.md): enunciado P14, con ejercicios de SQL, teoría, seguridad, MongoDB, Neo4j y Cassandra.
 - [Ejercicio de stored procedures](ejercicio-stored-procedure/README.md): registro de entregas, con enunciado P09 e implementación MySQL SQL02.
 - [Ejercicio MongoDB e-commerce](mongodb-ecommerce/README.md): enunciado P11 y solución oficial P11A, con diferencias de alcance registradas.

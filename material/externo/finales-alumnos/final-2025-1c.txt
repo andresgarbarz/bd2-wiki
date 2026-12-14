@@ -1,0 +1,6 @@
+Ej1: Tengo muchos usuarios en una app que usa como bd mySql. Que tipo de indice usarias para el userID para que se pueda acceder mas rapido en el login
+Ej2: Quiero guardar archivos XML donde ninguno esta relacionado con el otro, y cada uno puede tener elementos distintos (opciones: columnar, clave valor, de documuentos, grafos)
+Ej3: Si NEO es clave para esquematizar relaciones, porqiue no es usado por X, Linkedin, IG, Facebook
+Ej4: Tengo un jueguito donde tengo un userID y un score. Se preveen 1000000000 escrituras por segundo. Que BD usarias?
+Ej5: el de naufraguito
+Ej6: El de REDIS

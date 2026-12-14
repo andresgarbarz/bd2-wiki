@@ -36,6 +36,9 @@
 | `MATCH` | Regla que determina cómo se tratan nulos en una clave extranjera compuesta. | [T09, pp. 12–14] |
 | `NULL` | Ausencia de valor; no equivale a cero ni cadena vacía. | [T05A, p. 15; T05B, p. 24] |
 | Persistencia políglota | Uso conjunto de tecnologías de datos según la necesidad. | [C01, p. 5] |
+| Condición de carrera (*race condition*) | El resultado depende del orden de transacciones concurrentes, como dos que actualizan el mismo saldo. Los finales lo llaman *lost update* cuando una escritura pisa a otra; ese nombre es complemento. | [T11, p. 23] |
+| Shared lock / exclusive lock | El compartido deja leer a varias transacciones sin que ninguna modifique el dato; el exclusivo deja leer y modificar a una sola. | [T11, p. 25] |
+| Timestamp ordering | Cada transacción recibe un sello de tiempo y se ejecutan en ese orden; ante un conflicto, gana el sello más bajo. | [T11, p. 27] |
 | Lectura fantasma | Cambio en el conjunto de filas que satisface una consulta por inserciones o borrados concurrentes. | [T11, p. 24] |
 | Lectura no repetible | Cambio del valor observado al volver a leer una fila dentro de la misma transacción. | [T11, p. 24] |
 | Lectura sucia | Lectura de cambios de otra transacción todavía no confirmada. | [T11, p. 23] |
