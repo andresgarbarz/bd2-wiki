@@ -17,6 +17,18 @@ Enunciados de finales de Bases de Datos II. La resolución, con la justificació
 
 **Repetidos detectados por contenido.** El náufrago aparece igual en 2023-2C, 2025-1C y 2025-2C (1.ª fecha). Sentinel, en 2023-2C y 2025-1C. El XML no relacionado, en 2025-1C y 2025-2C (2.ª fecha, con el agregado de modificar un campo). El videojuego de puntajes, en 2025-1C (mil millones de escrituras por segundo) y 2025-2C (2.ª fecha, un millón). Neo4j en redes sociales, en 2025-1C y 2025-2C (1.ª fecha).
 
+## Simulacros
+
+Cinco simulacros **no oficiales** de 20 preguntas, con el formato y el reparto de temas del final 2026-1C. No repiten preguntas entre sí y no incluyen HBase ni PostGIS, que no están en el material cargado. La dificultad sube del 1 al 5. Las respuestas van en archivos aparte, con la cita de cátedra de cada una.
+
+| Simulacro | Respuestas |
+|---|---|
+| [simulacro-2026-1](simulacros/simulacro-2026-1.md) | [respuestas 1](simulacros/respuestas/simulacro-2026-1-respuestas.md) |
+| [simulacro-2026-2](simulacros/simulacro-2026-2.md) | [respuestas 2](simulacros/respuestas/simulacro-2026-2-respuestas.md) |
+| [simulacro-2026-3](simulacros/simulacro-2026-3.md) | [respuestas 3](simulacros/respuestas/simulacro-2026-3-respuestas.md) |
+| [simulacro-2026-4](simulacros/simulacro-2026-4.md) | [respuestas 4](simulacros/respuestas/simulacro-2026-4-respuestas.md) |
+| [simulacro-2026-5](simulacros/simulacro-2026-5.md) | [respuestas 5](simulacros/respuestas/simulacro-2026-5-respuestas.md) |
+
 ## Patrón del final
 
 El formato cambió. Los finales 2023–2025 eran cortos (5–7 ítems): V/F con justificación, opción múltiple, sentencias y preguntas de "elegir y justificar una base de datos". El final 2026-1C son **20 preguntas de opción múltiple** que recorren toda la materia, con más peso en NoSQL.
