@@ -4,7 +4,7 @@ Esta es la puerta de entrada al conocimiento curado. Cada afirmación importante
 
 ## Apuntes para el final
 
-Para **aprender cada tema de cero** (explicación paso a paso, ejemplos, preguntas de parciales anteriores con respuesta, errores típicos y autoevaluación), empezá por los [apuntes](apuntes/README.md): 19 apuntes en orden de estudio, del modelo relacional a DynamoDB. Para **practicar el formato del final**, usá los [finales anteriores](../practica/finales/README.md). Las páginas de abajo son la síntesis con fuentes, para repasar.
+Para **aprender cada tema de cero** (explicación paso a paso, ejemplos, preguntas de parciales anteriores con respuesta, errores típicos y autoevaluación), empezá por los [apuntes](apuntes/README.md): 19 apuntes en orden de estudio, del modelo relacional a DynamoDB. Para **repasar todo antes de resolver**, leé el [apunte de final](apuntes/apunte-de-final.md): una versión concisa de los 19, orientada a los ejercicios del final. Para **practicar el formato del final**, usá los [finales anteriores](../practica/finales/README.md). Las páginas de abajo son la síntesis con fuentes, para repasar.
 
 ## Ruta sugerida
 

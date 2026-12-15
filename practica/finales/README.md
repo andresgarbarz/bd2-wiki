@@ -1,6 +1,6 @@
 # Finales anteriores
 
-Enunciados de finales de Bases de Datos II. La resolución, con la justificación de cátedra de cada ítem y la revisión de las respuestas de los alumnos, está aparte en [solucion.md](solucion.md), para que puedas practicar sin verla.
+Enunciados de finales de Bases de Datos II. La resolución, con la justificación de cátedra de cada ítem y la revisión de las respuestas de los alumnos, está aparte en [solucion.md](solucion.md), para que puedas practicar sin verla. Antes de empezar, conviene leer el [apunte de final](../../wiki/apuntes/apunte-de-final.md): reúne lo que piden estos ejercicios, sin dar las respuestas.
 
 | Examen | Fuente | Qué hay | Respuestas |
 |---|---|---|---|

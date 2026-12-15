@@ -10,6 +10,8 @@ Todos siguen el mismo formato:
 - **Complemento del agente**: lo que no está en el material de la cátedra y se agregó para que la explicación cierre.
 - **Errores típicos**, **autoevaluación** (respuestas desplegables) y **para practicar**.
 
+**Antes del final:** el [apunte de final](apunte-de-final.md) condensa los 19 apuntes en una sola lectura, orientada a los ejercicios de los finales: reglas, tablas de decisión ("¿qué base elijo?") y una lista de trampas.
+
 ## Índice
 
 ### Bloque relacional
